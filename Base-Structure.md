@@ -11,13 +11,17 @@ Main components:
 
 ## Data input
 Following input elements are required:
-* fuel quantity
-* distance
-* total distance
-* price per litre
-* total price
+* fuel consumption calculation
+* * fuel quantity
+* * distance
+* * total distance
+* * price per litre
+* * total price
+* vehicle information
+* * producer
 
 ## Data output
+vehicle information (producer, model, VIN...)
 Fill out!
 
 ## Data model
