@@ -1,1 +1,0 @@
-Let's collect here the ideas and provide some structure.
