@@ -12,11 +12,11 @@ Main components:
 ## Data input
 Following input elements are required:
 * fuel consumption calculation
-* * fuel quantity
-* * distance
+* * fuel quantity (double l)
+* * distance ()
 * * total distance
-* * price per litre
-* * total price
+* * price per litre (double, lv\eur)
+* * total price (double, lv\eur)
 * vehicle information
 * * producer
 
