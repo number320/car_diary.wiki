@@ -32,6 +32,6 @@ Following input elements are required:
 * list of all refuling or last 3 refueling (suitable for sending to the e-mail and printing)
 * diagram with bars 
 * diagram with curls (Като синусоида)
-* options to share in social media (all types)
+* options to share in social media (all types results)
 ## Data model
 Will be defined at later point
