@@ -30,7 +30,7 @@ Following input elements are required:
 ## Data output
 * owner + vehicle information (producer, model, VIN...) + actuall date is a header in all types
 * list of all refuling or last 3 refueling (tables? suitable for sending to the e-mail and printing)
-* diagram with bars 
+* diagram with bars (x axis - actuall range + date of refuel, y axis - consumption)
 * diagram with curls (Като синусоида)
 * options to share in social media (all types results)
 
