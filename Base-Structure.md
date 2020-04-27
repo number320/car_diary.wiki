@@ -12,7 +12,7 @@ Main components:
 ## Data input
 Following input elements are required:
 * fuel consumption calculation
-* * fuel quantity (double l/km or ml/gal)
+* * fuel quantity (double l/km or ml/gal) (I want to have an option to change the currency and dimensions type in option screen in the future - metric or imperial)
 * * distance from the last refueling (double, km or ml)
 * * total distance (double, km or ml)
 * * price per litre or gallon (double, lv\eur)
