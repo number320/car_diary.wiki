@@ -18,7 +18,10 @@ Following input elements are required:
 * * price per litre (double, lv\eur)
 * * total price (double, lv\eur)
 * vehicle information
-* * producer
+* * producer (String)
+* * modell (String)
+* * VIN id (String)
+* * 
 
 ## Data output
 vehicle information (producer, model, VIN...)
