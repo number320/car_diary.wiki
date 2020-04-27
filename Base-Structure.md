@@ -36,3 +36,7 @@ Following input elements are required:
 
 ## Data model
 Will be defined at later point
+
+## Screens
+Start screen:
+![Start screen](https://github.com/number320/car_diary/blob/master/FirstScreen.jpg)
