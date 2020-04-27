@@ -12,10 +12,10 @@ Main components:
 ## Data input
 Following input elements are required:
 * fuel consumption calculation
-* * fuel quantity (double l)
-* * distance ()
-* * total distance
-* * price per litre (double, lv\eur)
+* * fuel quantity (double l/km or ml/gal)
+* * distance from the last refueling (double, km or ml)
+* * total distance (double, km or ml)
+* * price per litre or gallon (double, lv\eur)
 * * total price (double, lv\eur)
 * vehicle information
 * * producer (String)
