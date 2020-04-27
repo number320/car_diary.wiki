@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/number320/car_diary/master/SecondScreen.jpg)Let's collect here the ideas and provide some structure.
+Let's collect here the ideas and provide some structure.
 
 # Base structure
 
@@ -40,3 +40,5 @@ Will be defined at later point
 ## Screens
 Start screen:  
 ![Start screen](https://github.com/number320/car_diary/blob/master/FirstScreen.jpg)
+Car details screen:  
+![](https://raw.githubusercontent.com/number320/car_diary/master/SecondScreen.jpg)
