@@ -35,13 +35,10 @@ Following input elements are required:
 * options to share in social media (all types results)
 
 ## Data model
-Will be defined at later point
+See [https://github.com/number320/car_diary/wiki/Data-Model](Data Model)
 
 ## Screens
 Start screen:  
 ![Start screen](https://github.com/number320/car_diary/blob/master/FirstScreen.jpg)  
 Car details screen:  
 ![](https://raw.githubusercontent.com/number320/car_diary/master/SecondScreen.jpg)  
-
-# Data Model
-Upload diagram here
