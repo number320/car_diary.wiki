@@ -35,7 +35,7 @@ Following input elements are required:
 * options to share in social media (all types results)
 
 ## Data model
-See [https://github.com/number320/car_diary/wiki/Data-Model](Data Model)
+See [Data Model](https://github.com/number320/car_diary/wiki/Data-Model)
 
 ## Screens
 Start screen:  
