@@ -1,4 +1,4 @@
-Let's collect here the ideas and provide some structure.
+![](https://raw.githubusercontent.com/number320/car_diary/master/SecondScreen.jpg)Let's collect here the ideas and provide some structure.
 
 # Base structure
 
