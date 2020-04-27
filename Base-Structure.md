@@ -28,7 +28,7 @@ Following input elements are required:
 * * e-mail address (String, if you want to recive an e-mail reminder or report) in progress
 
 ## Data output
-owner + vehicle information (producer, model, VIN...) is a header in both types
+owner + vehicle information (producer, model, VIN...) is a header in all types
 
 
 ## Data model
