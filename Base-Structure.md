@@ -33,5 +33,6 @@ Following input elements are required:
 * diagram with bars 
 * diagram with curls (Като синусоида)
 * options to share in social media (all types results)
+
 ## Data model
 Will be defined at later point
