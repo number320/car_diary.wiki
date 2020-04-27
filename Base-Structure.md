@@ -28,7 +28,7 @@ Following input elements are required:
 * * e-mail address (String, if you want to recive an e-mail reminder or report)
 
 ## Data output
-vehicle information (producer, model, VIN...)
+owner + vehicle information (producer, model, VIN...) 
 Fill out!
 
 ## Data model
