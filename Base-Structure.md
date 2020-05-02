@@ -12,7 +12,7 @@ Main components:
 ## Data input
 Following input elements are required:
 * fuel consumption calculation
-* * fuel quantity (double l/km or ml/gal) (I want to have an option to change the currency and dimensions type in option screen in the future - metric or imperial)
+* * fuel quantity (double l or gal) (I want to have an option to change the currency and dimensions type in option screen in the future - metric or imperial)
 * * distance from the last refueling (double, km or ml)
 * * total distance (double, km or ml)
 * * price per litre or gallon (double, lv\eur)
@@ -39,6 +39,6 @@ See [Data Model](https://github.com/number320/car_diary/wiki/Data-Model)
 
 ## Screens
 Start screen:  
-![Start screen](https://github.com/number320/car_diary/blob/master/FirstScreen.jpg)  
+![Start screen](https://github.com/number320/car_diary/blob/master/documents/pictures/FirstScreen.jpg)  
 Car details screen:  
-![](https://raw.githubusercontent.com/number320/car_diary/master/SecondScreen.jpg)  
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/SecondScreen.jpg)  
