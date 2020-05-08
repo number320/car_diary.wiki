@@ -41,14 +41,14 @@ See [Data Model](https://github.com/number320/car_diary/wiki/Data-Model)
 Start screen:  
 ![Start screen](https://github.com/number320/car_diary/blob/master/documents/pictures/FirstScreen.jpg)  
 Car details screen:  
-![](https://github.com/number320/car_diary/blob/master/documents/pictures/SecondScreen.jpg)  
-Owner details screen:
-![](https://github.com/number320/car_diary/blob/master/documents/pictures/PersonScreen.jpg)
-Engine info screen:
-![](https://github.com/number320/car_diary/blob/master/documents/pictures/EngineScreen.jpg)
-Tyre info screen:
-![](https://github.com/number320/car_diary/blob/master/documents/pictures/TyreScreen.jpg)
-Refuel screen:
-![](https://github.com/number320/car_diary/blob/master/documents/pictures/RefuelScreen.jpg)
-Result screen:
-![](https://github.com/number320/car_diary/blob/master/documents/pictures/ResultScrren.jpg)
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/SecondScreen.jpg).    
+Owner details screen:  
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/PersonScreen.jpg). 
+Engine info screen:  
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/EngineScreen.jpg). 
+Tyre info screen:  
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/TyreScreen.jpg). 
+Refuel screen:  
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/RefuelScreen.jpg). 
+Result screen:  
+![](https://github.com/number320/car_diary/blob/master/documents/pictures/ResultScrren.jpg). 
